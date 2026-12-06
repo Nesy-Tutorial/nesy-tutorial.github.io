@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeurIPS 2026 Tutorial · LLM &amp; Symbolic Reasoning and Agents</title>
+  <meta name="description" content="NeurIPS 2026 Tutorial (Sydney, Dec 7, 2026): Background, LLM for Symbolic, Symbolic for LLM, and LLM + Symbolic (Neuro-Symbolic Agent)." />
+
+  <!-- Clean academic typography (falls back gracefully to system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">NeurIPS 2026 Tutorial</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#outline">Outline</a>
+        <a href="#speakers">Speakers</a>
+      </nav>
+
+      <!-- EDIT HERE: Point directly to your full slide deck PDF or Google Slides URL -->
+      <a href="slides/full-tutorial-slides.pdf" class="btn btn-sm btn-primary nav-cta">Slides (PDF)</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="venue-badge">
+          <span class="venue-tag">NeurIPS 2026 · Tutorial</span>
+          <!-- EDIT HERE: Add room number once announced -->
+          <span class="venue-meta">December 7, 2026 &nbsp;·&nbsp; 14:00 – 17:00 AEDT &nbsp;·&nbsp; Sydney, Australia</span>
+        </div>
+
+        <!-- EDIT HERE: Replace with your exact Tutorial Title -->
+        <h1 class="hero-title">
+          Neuro-Symbolic Reasoning and Agents:<br />
+          <span class="hero-title-accent">Bridging Large Language Models and Symbolic Methods</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Large language models bring transformative flexibility yet remain unreliable in rigorous
+          reasoning. This tutorial charts the full synergy between LLMs and symbolic AI—from
+          LLM-accelerated search and symbolic-augmented reasoning to neuro-symbolic agent systems.
+        </p>
+
+        <div class="hero-actions">
+          <!-- EDIT HERE: Replace href with your full deck PDF or external slides URL -->
+          <a href="slides/full-tutorial-slides.pdf" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="12" y1="18" x2="12" y2="12"/>
+              <polyline points="9 15 12 18 15 15"/>
+            </svg>
+            Full Slides (PDF)
+          </a>
+          <a href="#outline" class="btn btn-secondary">
+            Explore Outline
+          </a>
+          <a href="#speakers" class="btn btn-ghost">
+            Meet the Speakers
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. OVERVIEW ==================== -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01 · Overview</span>
+          <h2 class="section-title">About This Tutorial</h2>
+        </div>
+
+        <div class="overview-prose">
+          <p>
+            Despite rapid advances in scale and post-training, <strong>LLM reasoning remains unreliable</strong>
+            on tasks demanding strict logical consistency, exact calculation, long-horizon planning,
+            and verifiable execution. At the same time, <strong>LLMs bring new changes</strong>
+            to symbolic AI—offering rich semantic priors, code generation, and natural-language
+            interfaces that classical formal systems historically lacked.
+          </p>
+          <p>
+            This tutorial systematically explores the synergy between neural language models and
+            symbolic methods across four parts: <strong>Background</strong>,
+            <strong>LLM for Symbolic</strong> (LLM-Accelerated Search),
+            <strong>Symbolic for LLM</strong> (Symbolic-Augmented LLM Reasoning), and
+            <strong>LLM + Symbolic</strong> (Neuro-Symbolic Agent).
+          </p>
+        </div>
+
+        <!-- Four-Part Tutorial Architecture -->
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">Part 01</div>
+            <h3>Background</h3>
+            <p>
+              LLM reasoning remains unreliable on rigorous tasks, while LLMs bring new changes and
+              capabilities to classical symbolic AI.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">Part 02 · LLM → Symbolic</div>
+            <h3>LLM for Symbolic</h3>
+            <p>
+              <strong>LLM-Accelerated Search:</strong> using LLMs to guide search, propose heuristics,
+              and accelerate classical symbolic methods.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">Part 03 · Symbolic → LLM</div>
+            <h3>Symbolic for LLM</h3>
+            <p>
+              <strong>Symbolic-Augmented LLM Reasoning:</strong> integrating formal representations,
+              solvers, and symbolic verification to strengthen LLM reasoning.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">Part 04 · LLM + Symbolic</div>
+            <h3>LLM + Symbolic</h3>
+            <p>
+              <strong>Neuro-Symbolic Agent:</strong> powering the agent harness with symbolic methods
+              across tools &amp; action spaces, memory &amp; skills, planning, and safety.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. OUTLINE ==================== -->
+    <section class="section section-alt" id="outline">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">02 · Outline</span>
+          <h2 class="section-title">Tutorial Outline &amp; Schedule</h2>
+          <p class="section-desc">
+            December 7, 2026 &nbsp;·&nbsp; 14:00 – 17:00 AEDT (Sydney Time)
+          </p>
+        </div>
+
+        <ol class="outline-list">
+          <li class="outline-card">
+            <div class="outline-meta">
+              <span class="outline-index">Part 01</span>
+              <span class="outline-time">14:00 – 14:20</span>
+              <span class="outline-duration">20 min</span>
+            </div>
+            <div class="outline-body">
+              <div class="outline-heading">
+                <h3>Background</h3>
+                <div class="outline-badges">
+                  <span class="outline-speaker">Lan-Zhe Guo</span>
+                  <a href="slides/part01-background.pdf" class="outline-slide-link">Slides (PDF)</a>
+                </div>
+              </div>
+              <ul class="outline-topics">
+                <li>LLM reasoning remains unreliable</li>
+                <li>LLMs bring new changes</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="outline-card">
+            <div class="outline-meta">
+              <span class="outline-index">Part 02</span>
+              <span class="outline-time">14:20 – 14:35</span>
+              <span class="outline-duration">15 min</span>
+            </div>
+            <div class="outline-body">
+              <div class="outline-heading">
+                <h3>LLM for Symbolic</h3>
+                <div class="outline-badges">
+                  <span class="outline-speaker">Lan-Zhe Guo</span>
+                  <a href="slides/part02-llm-for-symbolic.pdf" class="outline-slide-link">Slides (PDF)</a>
+                </div>
+              </div>
+              <ul class="outline-topics">
+                <li>LLM-Accelerated Search</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="outline-card">
+            <div class="outline-meta">
+              <span class="outline-index">Part 03</span>
+              <span class="outline-time">14:35 – 15:35</span>
+              <span class="outline-duration">60 min</span>
+            </div>
+            <div class="outline-body">
+              <div class="outline-heading">
+                <h3>Symbolic for LLM</h3>
+                <div class="outline-badges">
+                  <span class="outline-speaker">Haoxuan Li</span>
+                  <a href="slides/part03-symbolic-for-llm.pdf" class="outline-slide-link">Slides (PDF)</a>
+                </div>
+              </div>
+              <ul class="outline-topics">
+                <li>Symbolic-Augmented LLM Reasoning</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="outline-break" aria-label="Break">
+            <span class="break-time">15:35 – 15:50</span>
+            <span class="break-label">Break (15 min)</span>
+          </li>
+
+          <li class="outline-card">
+            <div class="outline-meta">
+              <span class="outline-index">Part 04</span>
+              <span class="outline-time">15:50 – 16:50</span>
+              <span class="outline-duration">60 min</span>
+            </div>
+            <div class="outline-body">
+              <div class="outline-heading">
+                <h3>LLM + Symbolic</h3>
+                <div class="outline-badges">
+                  <span class="outline-speaker">Lan-Zhe Guo</span>
+                  <a href="slides/part04-neuro-symbolic-agent.pdf" class="outline-slide-link">Slides (PDF)</a>
+                </div>
+              </div>
+              <ul class="outline-topics">
+                <li><strong>Neuro-Symbolic Agent</strong></li>
+                <li>Foundations, Tools &amp; Action Spaces, Memory &amp; Skills, Planning, and Safety</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="outline-break" aria-label="Q&A">
+            <span class="break-time">16:50 – 17:00</span>
+            <span class="break-label">Q&amp;A &amp; Open Discussion (10 min)</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SPEAKERS ==================== -->
+    <section class="section" id="speakers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">03 · Speakers</span>
+          <h2 class="section-title">Tutorial Speakers</h2>
+          <p class="section-desc">
+            Organizers and presenters for the NeurIPS 2026 Tutorial.
+          </p>
+        </div>
+
+        <div class="speakers-grid">
+          <!-- Speaker 1: Haoxuan Li -->
+          <article class="speaker-card">
+            <a class="speaker-avatar" href="https://haoxuanli-pku.github.io/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/haoxuan-li.jpg" alt="Haoxuan Li" />
+            </a>
+            <h3 class="speaker-name">
+              <a href="https://haoxuanli-pku.github.io/" target="_blank" rel="noopener noreferrer">Haoxuan Li</a>
+            </h3>
+            <p class="speaker-affil">Peking University</p>
+            <a class="speaker-email" href="mailto:hxli@pku.edu.cn">hxli@pku.edu.cn</a>
+          </article>
+
+          <!-- Speaker 2: Lan-Zhe Guo -->
+          <article class="speaker-card">
+            <a class="speaker-avatar" href="https://www.lamda.nju.edu.cn/guolz/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/lan-zhe-guo.jpg" alt="Lan-Zhe Guo" class="avatar-scale" />
+            </a>
+            <h3 class="speaker-name">
+              <a href="https://www.lamda.nju.edu.cn/guolz/" target="_blank" rel="noopener noreferrer">Lan-Zhe Guo</a>
+            </h3>
+            <p class="speaker-affil">Nanjing University</p>
+            <a class="speaker-email" href="mailto:guolz@nju.edu.cn">guolz@nju.edu.cn</a>
+          </article>
+
+          <!-- Speaker 3: Wang-Zhou Dai -->
+          <article class="speaker-card">
+            <a class="speaker-avatar" href="https://daiwz.net/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/wang-zhou-dai.jpg" alt="Wang-Zhou Dai" />
+            </a>
+            <h3 class="speaker-name">
+              <a href="https://daiwz.net/" target="_blank" rel="noopener noreferrer">Wang-Zhou Dai</a>
+            </h3>
+            <p class="speaker-affil">Nanjing University</p>
+            <a class="speaker-email" href="mailto:daiwz@nju.edu.cn">daiwz@nju.edu.cn</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">NeurIPS 2026 Tutorial · December 7, 2026 · Sydney, Australia</p>
+      <p class="footer-meta">
+        <!-- EDIT HERE: Add your preferred contact email -->
+        Hosted on GitHub Pages
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,4 +1,4 @@
-# NeurIPS 2026 Tutorial · Neuro-Symbolic Reasoning and Agents
+# NeurIPS 2026 Tutorial · Neuro-Symbolic Learning in the Era of Large Language Models
 
 Official website for the **NeurIPS 2026 Tutorial** (December 7, 2026 · 14:00 – 17:00 AEDT · Sydney, Australia).
 

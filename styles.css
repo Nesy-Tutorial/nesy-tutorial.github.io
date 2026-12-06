@@ -233,11 +233,13 @@ code {
 
 .hero-title {
   margin: 0 0 20px;
+  max-width: 860px;
   font-size: clamp(2rem, 4vw, 2.85rem);
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: -0.028em;
   color: var(--ink-dark);
+  text-wrap: balance;
 }
 
 .hero-title-accent {

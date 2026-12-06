@@ -606,6 +606,17 @@ code {
   border-color: var(--teal);
 }
 
+.outline-slide-soon {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  background: var(--bg-alt);
+  border: 1px dashed var(--border-strong);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+}
+
 .outline-topics {
   margin: 0;
   padding-left: 18px;
